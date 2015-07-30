@@ -1,0 +1,1 @@
+This page gives a detailed outline of the planning process that goes into organizing a successful d|Bootcamp. 
