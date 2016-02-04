@@ -1,4 +1,6 @@
-Welcome to the d|Bootcamps by Code for Africa wiki. This wiki is intended to help you plan for and run a Data Bootcamp in your city as well as see ideas & prototypes from the d|Bootcamps grow to fruition.
+Welcome to Code for Africa's wiki for organisers of d|Bootcamps and d|StoryCamps. 
+
+This wiki is intended to help you plan for and run a hands-on data literacy workshop in your city, with a strong aftercare programme to help any ideas or prototypes from the d|Bootcamps grow to fruition.
 
 The wiki gives insight into the Planning, Running and Aftercare of a successful Data Bootcamp.
 
