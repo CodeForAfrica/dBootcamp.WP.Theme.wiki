@@ -25,6 +25,9 @@
 ## Previous d|StoryCamps
 
 * **[?]()**
+* **[Abuja (Nigeria)]()**
+* **[Gaborone (Botswana)]()**
+* **[Johannesburg (South Africa)]()**
 * **[Maputo (Mozambique)]()**
 * **[Marrakech (Morocco)]()**
 * **[Nairobi (Kenya)]()**
