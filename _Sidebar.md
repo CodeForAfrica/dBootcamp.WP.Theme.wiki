@@ -9,28 +9,26 @@
 ## Previous d|Bootcamps
 
 * **[Accra (Ghana)](http://ghana.dbootcamp.org)**
-* **[Abuja (Nigeria)](http://nigeria.dbootcamp.org)**
+* **[Abuja (Nigeria)](http://dclinic.dbootcamp.org/)**
 * **[Chisinau (Moldova)](http://moldova.dbootcamp.org/)**
 * **[Grahamstown (South Africa)](https://sites.google.com/site/databootcampsa/)**
-* **[?]()**
-* **[?]()**
+* **[Nairobi (Kenya)](http://nairobi.dbootcamp.org/)**
+* **[Juba (South Sudan)](http://southsudan.dbootcamp.org/)**
 * **[Kampala (Uganda)](http://kampala.dbootcamp.org/)**
 * **[Karachi (Pakistan)](http://karachi.dbootcamp.org/)**
 * **[Kathmandu (Nepal)](http://nepal.dbootcamp.org/)**
-* **[Nairobi (Kenya)](http://nairobi.dbootcamp.org/)**
-* **[?]()**
-* **[?]()**
+* **[Lilongwe (Malawi)](http://malawi.dbootcamp.org/)**
+* **[Tunis (Tunisia)](http://tunisia.dbootcamp.org/)**
 * **[Singapore (Singapore)](http://singapore.dbootcamp.org/)**
 * **[Taipei (Taiwan)](http://dbootcamp.taipei/en/)**
 * **[Washington DC (U.S.A.)](http://washington.dbootcamp.org/)**
 
 ## Previous d|StoryCamps
 
-* **[?]()**
-* **[Abuja (Nigeria)]()**
-* **[Gaborone (Botswana)]()**
+* **[Dakar (Senegal)](http://dakar.ujuzi.org)**
+* **[Gaborone (Botswana)](http://gaborone.ujuzi.org/)**
 * **[Johannesburg (South Africa)]()**
-* **[Maputo (Mozambique)]()**
+* **[Maputo (Mozambique)](http://maputo.ujuzi.org)**
+* **[Nairobi (Kenya)](http://nairobi.ujuzi.org)*
 * **[Marrakech (Morocco)]()**
-* **[Nairobi (Kenya)]()**
-* **[?]()**
+* **[Abuja (Nigeria)]()**
