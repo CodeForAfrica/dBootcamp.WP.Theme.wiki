@@ -9,4 +9,3 @@ Over four years, in twenty-three countries and spanning five continents, Code Fo
 d|bootcamps are data journalism training events designed to give journalists, civic activists, developers and designers a crash-course in the most important techniques and tools needed to make sense of data.
 The success of the d|bootcamps has prompted a need to scale the program by opening up the resources and content of the program as well as sharing the wealth of knowledge amassed over the last four years.
 
-![d|Bootcamps by Code For Africa](https://drive.google.com/file/d/0B0yd9NmqxjWQMkZjcXZsQTRyYlE/view?usp=sharing)
