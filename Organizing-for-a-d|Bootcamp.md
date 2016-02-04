@@ -2,7 +2,7 @@ Data Bootcamps (d|Bootcamps) are an integral part of Code For Africa's digital l
 
 **INTRODUCTION**
 
-Over four years, in twenty-three countries and spanning five continents, Code For Africa, in partnership with the World Bank Institute, International Center for Journalists, Hacks/Hackers Africa, African Media Initiative, among others, has put together 29 of the best digital literacy workshops- also known as d|Bootcamps- the whole world over.    
+Over four years, in twenty-three countries and spanning five continents, Code For Africa, in partnership with the [World Bank Institute](http://www.worldbank.org), [International Center for Journalists](http://www.worldbank.org), [Hacks/Hackers Africa](http://facebook.com/HacksHackersAfrica/), [African Media Initiative](http://africanmediainitiative.org), among others, has put together [29 of the best digital literacy workshops](https://callmealien.cartodb.com/viz/f0d44f26-24c3-11e5-a9a0-0e0c41326911/embed_map)- also known as d|Bootcamps- the whole world over.    
 
 **What is a d|Bootcamp?**
 
