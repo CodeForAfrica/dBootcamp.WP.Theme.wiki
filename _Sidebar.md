@@ -1,8 +1,8 @@
 ## **[Wiki Home](https://github.com/CodeForAfrica/dBootcamps/wiki)**
 
 * **[Planning a d|Bootcamp](https://github.com/CodeForAfrica/dBootcamps/wiki/Organizing-for-a-d%7CBootcamp-Event)**
- * [Checklist](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Planning-Checklist)
- * [Draft Agenda](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Agenda)
+ * [d|Bootcamp Checklist](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Planning-Checklist)
+ * [Draft d|Bootcamp Agenda](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Agenda)
 * **[Running a d|Bootcamp]()**
 * **[d|Bootcamp Aftercare]()**
 
