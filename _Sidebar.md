@@ -29,6 +29,6 @@
 * **[Gaborone (Botswana)](http://gaborone.ujuzi.org/)**
 * **[Johannesburg (South Africa)]()**
 * **[Maputo (Mozambique)](http://maputo.ujuzi.org)**
-* **[Nairobi (Kenya)](http://nairobi.ujuzi.org)*
+* **[Nairobi (Kenya)](http://nairobi.ujuzi.org)**
 * **[Marrakech (Morocco)]()**
 * **[Abuja (Nigeria)]()**
