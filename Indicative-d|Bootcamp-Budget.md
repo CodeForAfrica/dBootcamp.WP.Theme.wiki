@@ -57,7 +57,8 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 
 ## B. EVENT SPONSORS
 
-| I. TRAINER COSTS                           | CONTRIBUTION | CONTRIBUTION |
+### I. TRAINER COSTS  
+|    PARTICULARS                             | CONTRIBUTION | CONTRIBUTION |
 |--------------------------------------------|--------------|--------------|
 | Domain Expert co-development of curriculum | $0           | $0           |
 | Course Development & Trainer fees: 1       | $0           | $0           |
@@ -70,6 +71,8 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | Hotel Costs: Trainer 2                     | $0           | $0           |
 | Hotel Costs: Trainer 3                     | $0           | $0           |
 | Visa Costs (~$?/each x ? experts)          | $0           | $0           |
+
+### II. VENUE COSTS 
 
 | PARTICULARS                                                         | CONTRIBUTION |CONTRIBUTION |
 |---------------------------------------------------------------------|--------------|-------------|
