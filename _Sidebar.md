@@ -3,6 +3,7 @@
 * **[Planning a d|Bootcamp](https://github.com/CodeForAfrica/dBootcamps/wiki/Organizing-for-a-d%7CBootcamp-Event)**
  * [d|Bootcamp Checklist](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Planning-Checklist)
  * [Draft d|Bootcamp Agenda](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Agenda)
+ * [Indicative d|Bootcamp Budget](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/Indicative-d%7CBootcamp-Budget)
 * **[Running a d|Bootcamp]()**
 * **[d|Bootcamp Aftercare]()**
 
