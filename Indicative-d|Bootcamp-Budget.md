@@ -2,7 +2,8 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 
 ## A. ACTUAL COSTS
 
-### I. TRAINER COSTS   
+#### I. Trainer Costs 
+ 
 |PARTICULARS                                 | RATE | QTY | FQY | TOTAL BUDGET | ACTUAL COSTS |
 |--------------------------------------------|------|-----|-----|--------------|--------------|
 | Domain Expert co-development of curriculum | $0   | 0   | 1   | $0           | $0           |
@@ -17,7 +18,7 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | Hotel Costs: Trainer 3                     | $0   | 0   | 1   | $0           | $0           |
 | Visa Costs (~$?/each x ? experts)          | $0   | 0   | 1   | $0           | $0           |
 
-### II. VENUE COSTS 
+#### II. Venue Costs 
 
 | PARTICULARS                                                         	| RATE 	| QTY 	| FQY 	| TOTAL BUDGET 	| ACTUAL COST 	|
 |---------------------------------------------------------------------	|------	|-----	|-----	|--------------	|-------------	|
@@ -35,7 +36,7 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | Marketing Costs: social media campaigns                             	| $0   	| 1   	| 1   	| $0           	| $0          	|
 | Misc participant costs                                              	| $0   	| 1   	| 1   	| $0           	| $0          	|
 
-### III. PRIZES AND AWARDS
+#### III. Prizes and Awards
 
 | PARTICULARS                 | RATE   | QTY | FQY | TOTAL BUDGET | ACTUAL COST |
 |-----------------------------|--------|-----|-----|--------------|-------------|
@@ -44,7 +45,7 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | Certificates / other prizes | $5     | 100 | 1   | $500         | $0          |
 
 
-### IV. AFTERCARE PROGRAM COSTS
+### IV. Aftercare Program Costs
 
 | PARTICULARS                            | RATE   | QTY | FQY | TOTAL BUDGET | ACTUAL COST |
 |----------------------------------------|--------|-----|-----|--------------|-------------|
@@ -57,7 +58,8 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 
 ## B. EVENT SPONSORS
 
-### I. TRAINER COSTS  
+#### I. Trainer Costs
+  
 |    PARTICULARS                             | CONTRIBUTION | CONTRIBUTION |
 |--------------------------------------------|--------------|--------------|
 | Domain Expert co-development of curriculum | $0           | $0           |
@@ -72,7 +74,7 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | Hotel Costs: Trainer 3                     | $0           | $0           |
 | Visa Costs (~$?/each x ? experts)          | $0           | $0           |
 
-### II. VENUE COSTS 
+#### II. Venue Costs 
 
 | PARTICULARS                                                         | CONTRIBUTION |CONTRIBUTION |
 |---------------------------------------------------------------------|--------------|-------------|
@@ -90,7 +92,7 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | Marketing Costs: social media campaigns                             | $0           | $0          |
 | Misc participant costs                                              | $0           | $0          |
 
-### III. PRIZES AND AWARDS
+#### III. Prizes and Awards
 
 | PARTICULARS                 | CONTRIBUTION   | CONTRIBUTION |
 |-----------------------------|----------------|--------------|
@@ -98,8 +100,7 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | 2x Runner-up Prizes         | $0             | $0           |
 | Certificates / other prizes | $0             | $0           | 
 
-
-### IV. AFTERCARE PROGRAM COSTS
+### IV. Aftercare Program Costs
 
 | PARTICULARS                            | CONTRIBUTION | CONTRIBUTION |
 |----------------------------------------|--------------|--------------|
@@ -108,3 +109,60 @@ Here are the key components of a d|Bootcamp indicative Budget. Amore structured 
 | UI / UX design support                 | $0           | $0           |
 | Hosting / Domain Registration support  | $0           | $0           |
 | Marketing & Deployment support         | $0           | $0           |
+
+
+## C. UJUZI CORE PARTNERS
+
+#### I. Trainer Costs
+ 
+|    PARTICULARS                             | WORLD BANK CONTRIBUTION   | ICFJ CONTRIBUTION | CfAFRICA CONTRIBUTION |
+|--------------------------------------------|---------------------------|-------------------| --------------------- |
+| Domain Expert co-development of curriculum | $0                        | $0                |  $0                   |
+| Course Development & Trainer fees: 1       | $0                        | $0                |  $0                   |
+| Course Development & Trainer fees: 2       | $0                        | $0                |  $0                   |
+| Course Development & Trainer fees: 3       | $0                        | $0                |  $0                   |
+| Flights: Trainer 1                         | $0                        | $0                |  $0                   |
+| Flights: Trainer 2                         | $0                        | $0                |  $0                   |
+| Flights: Trainer 3                         | $0                        | $0                |  $0                   |
+| Hotel Costs: Trainer 1                     | $0                        | $0                |  $0                   |
+| Hotel Costs: Trainer 2                     | $0                        | $0                |  $0                   |
+| Hotel Costs: Trainer 3                     | $0                        | $0                |  $0                   |
+| Visa Costs (~$?/each x ? experts)          | $0                        | $0                |  $0                   |
+
+#### II. Venue Costs 
+
+| PARTICULARS                                                         |  WORLD BANK CONTRIBUTION   | ICFJ CONTRIBUTION | CfAFRICA CONTRIBUTION |
+|---------------------------------------------------------------------|---------------------------|-------------------| --------------------- |
+| Venue Hire (fully tech-equipped & connectivity)                     | $0                        | $0                |  $0                   |
+| VC Connectivity (recording + simultaneous translation if necessary) | $0                        | $0                |  $0                   |
+| Computers for use by participants                                   | $0                        | $0                |  $0                   |
+| Catering 1 (brown-bag lunchs = sandwich + cookie + fruit + juice)   |  $0                       | $0                |  $0                   |
+ | Catering 2 (3x per day = tea / coffee / bottle water + cookies)    | $0                        | $0                |  $0                   |
+| On-site Logistics + Secretariat Support (CfAfrica or ANCIR = $0)    |  $0                       | $0                |  $0                   |
+| Filming & Photography of presentations (contractor?)                |  $0                       | $0                |  $0                   |
+| Printing & Stationery: Posters / Name Tags / Agendas, etc           | $0                        | $0                |  $0                   |
+| Printing & Stationery: Course handouts / binding, etc               | $0                        | $0                |  $0                   |
+| Postage & Shipping (handouts / books / manuals, etc)                | $0                        | $0                |  $0                   |
+| Website costs: development + hosting costs                          | $0                        | $0                |  $0                   |
+| Marketing Costs: social media campaigns                             | $0                        | $0                |  $0                   |
+| Misc participant costs                                              | $0                        | $0                |  $0                   |
+
+#### III. Prizes and Awards
+
+| PARTICULARS                 | WORLD BANK CONTRIBUTION   | ICFJ CONTRIBUTION | CfAFRICA CONTRIBUTION |
+|-----------------------------|---------------------------|-------------------| --------------------- |
+| 1st Prize                   | $0                        | $0                |  $0                   |
+| 2x Runner-up Prizes         | $0                        | $0                |  $0                   |
+| Certificates / other prizes | $0                        | $0                |  $0                   |
+
+
+### IV. Aftercare Program Costs
+
+| PARTICULARS                            |  WORLD BANK CONTRIBUTION   | ICFJ CONTRIBUTION | CfAFRICA CONTRIBUTION |
+|----------------------------------------| ---------------------------|-------------------| --------------------- |
+| CfAfrica CitizenLab code support       |  $0                        | $0                |  $0                   |
+| ANCIR data scraping / research support |  $0                        | $0                |  $0                   |
+| UI / UX design support                 |  $0                        | $0                |  $0                   |
+| Hosting / Domain Registration support  |  $0                        | $0                |  $0                   |
+| Marketing & Deployment support         |  $0                        | $0                |  $0                   |
+
