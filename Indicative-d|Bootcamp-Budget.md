@@ -1,4 +1,4 @@
-Here are the key components of a d|Bootcamp indicative Budget. Amore structured template can be found [here](https://docs.google.com/spreadsheets/d/1GxRSFhuIDTOQsbqIrS7ZwLoHHQaxnBkQWUVRAuZKNQ0/edit?usp=sharing).
+Here are the key components of a d|Bootcamp indicative Budget. A more structured template can be found [here](https://docs.google.com/spreadsheets/d/1GxRSFhuIDTOQsbqIrS7ZwLoHHQaxnBkQWUVRAuZKNQ0/edit?usp=sharing).
 
 ## A. ACTUAL COSTS
 
