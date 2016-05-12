@@ -6,6 +6,8 @@
  * [Draft d|Bootcamp Agenda](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Agenda)
  * [Indicative d|Bootcamp Budget](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/Indicative-d%7CBootcamp-Budget)
 * **[Running a d|Bootcamp]()**
+ * [d|Bootcamp Session Briefs](https://github.com/CodeForAfrica/dBootcamp.WP.Theme/wiki/d%7CBootcamp-Sessions-Brief)
+ * 
 * **[d|Bootcamp Aftercare]()**
 
 ## Previous d|Bootcamps
